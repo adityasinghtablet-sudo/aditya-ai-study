@@ -17,8 +17,21 @@ st.set_page_config(
 )
 
 st.markdown("""
+<style>
+
 /* Professional AI StudyMate design */
 
+.stApp {
+    background-color: #F8FAFC;
+}
+
+.block-container {
+    max-width: 1100px;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Hero card */
 .hero-card {
     background: linear-gradient(120deg, #172554, #2563EB);
     padding: 38px;
@@ -31,7 +44,6 @@ st.markdown("""
     color: white;
     font-size: 38px;
     font-weight: 800;
-    margin-bottom: 10px;
 }
 
 .hero-card p {
@@ -39,6 +51,7 @@ st.markdown("""
     font-size: 16px;
 }
 
+/* Feature cards */
 .feature-card {
     background: white;
     border: 1px solid #E2E8F0;
@@ -58,18 +71,54 @@ st.markdown("""
     font-size: 14px;
 }
 
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #111827;
+}
+
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3,
+[data-testid="stSidebar"] p {
+    color: white !important;
+}
+
+/* Buttons */
+.stButton button,
+.stFormSubmitButton button {
+    background-color: #2563EB;
+    color: white;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+/* Chat cards */
+[data-testid="stChatMessage"] {
+    background-color: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+/* Input */
 .stTextInput input {
     min-height: 48px;
     border-radius: 12px;
 }
 
-.stButton button,
-.stFormSubmitButton button {
-    border-radius: 10px;
-    font-weight: 600;
+/* Footer */
+footer {
+    visibility: hidden;
 }
-<style>
 
+#MainMenu {
+    visibility: hidden;
+}
+
+</style>
+""", unsafe_allow_html=True)
 /* Main background */
 .stApp {
     background-color: #F8FAFC;
