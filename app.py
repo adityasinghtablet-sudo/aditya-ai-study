@@ -5,6 +5,95 @@ from pypdf import PdfReader
 from langchain_core.messages import SystemMessage, HumanMessage, AIMessage
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_groq import ChatGroq
+# ================================
+# WEBSITE DESIGN AND CUSTOMIZATION
+# ================================
+
+st.set_page_config(
+    page_title="AI StudyMate",
+    page_icon="🎓",
+    layout="wide",
+    initial_sidebar_state="expanded"
+)
+
+st.markdown("""
+<style>
+
+/* Main background */
+.stApp {
+    background-color: #F8FAFC;
+}
+
+/* Main content area */
+.block-container {
+    max-width: 1100px;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Dark sidebar */
+[data-testid="stSidebar"] {
+    background-color: #111827;
+}
+
+[data-testid="stSidebar"] * {
+    color: #FFFFFF;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 18px;
+    font-weight: 600;
+}
+
+/* Button hover */
+.stButton > button:hover {
+    background-color: #1D4ED8;
+    color: white;
+}
+
+/* Chat message cards */
+[data-testid="stChatMessage"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+/* Input fields */
+.stTextInput input {
+    border-radius: 12px;
+    border: 1px solid #CBD5E1;
+}
+
+/* File uploader */
+[data-testid="stFileUploader"] {
+    background-color: white;
+    border-radius: 14px;
+    border: 1px dashed #93C5FD;
+    padding: 12px;
+}
+
+/* Hide Streamlit footer */
+footer {
+    visibility: hidden;
+}
+
+#MainMenu {
+    visibility: hidden;
+}
+
+</style>
+""", unsafe_allow_html=True)
+
+# ================================
+# YOUR EXISTING BOT SETTINGS BELOW
+# ================================
 
 # ============================================================
 # EDIT ONLY THESE 3 SETTINGS TO CUSTOMIZE YOUR LIVE WEB APP!
