@@ -36,8 +36,35 @@ st.markdown("""
     background-color: #111827;
 }
 
-[data-testid="stSidebar"] * {
-    color: #FFFFFF;
+/* Sidebar text */
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3,
+[data-testid="stSidebar"] p {
+    color: #FFFFFF !important;
+}
+
+/* Dropdown */
+[data-testid="stSidebar"] [data-baseweb="select"] {
+    background: white;
+    color: #111827 !important;
+}
+
+[data-testid="stSidebar"] [data-baseweb="select"] * {
+    color: #111827 !important;
+}
+
+/* Upload box */
+[data-testid="stSidebar"] [data-testid="stFileUploader"] {
+    background: white;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+[data-testid="stSidebar"] [data-testid="stFileUploader"] * {
+    color: #111827 !important;
+}
 }
 
 /* Buttons */
