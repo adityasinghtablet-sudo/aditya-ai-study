@@ -20,9 +20,45 @@ Strict Refusal Rule: If asked about anything unrelated to studying or learning, 
 """
 MAX_DOC_CHARS = 15000
 
-st.set_page_config(page_title=BOT_NAME, page_icon="🤖")
-st.title(f"🤖 {BOT_NAME}")
-st.caption("Topic-Locked AI Chatbot + Document Q&A · Powered by LangChain (Gemini & Groq)")
+st.set_page_config(page_title="AI StudyMate", page_icon="🎓", layout="wide")
+
+st.markdown("""
+<style>
+    /* Hide Streamlit header, footer, and deploy button */
+    #MainMenu, footer, header {visibility: hidden;}
+    
+    /* Center and constrain chat width like ChatGPT/Claude */
+    .block-container {
+        max-width: 850px;
+        padding-top: 2rem;
+        padding-bottom: 5rem;
+    }
+
+    /* Style chat message containers */
+    [data-testid="stChatMessage"] {
+        background-color: #1E293B;
+        border: 1px solid #334155;
+        border-radius: 14px;
+        padding: 1rem 1.25rem;
+        margin-bottom: 0.75rem;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+
+    /* Differentiate user messages */
+    [data-testid="stChatMessage"]:has([data-testid="chatAvatarIcon-user"]) {
+        background-color: #1E1B4B;
+        border-color: #4338CA;
+    }
+
+    /* Polish sidebar buttons */
+    .stButton > button {
+        width: 100%;
+        border-radius: 8px;
+        font-weight: 500;
+        transition: all 0.2s ease;
+    }
+</style>
+""", unsafe_allow_html=True)
 
 # Sidebar dropdown to switch providers live
 provider = st.sidebar.selectbox(
