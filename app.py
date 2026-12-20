@@ -236,57 +236,7 @@ Strict Refusal Rule: If asked about anything unrelated to studying or learning, 
 """
 MAX_DOC_CHARS = 15000
 
-/* Professional AI StudyMate design */
 
-.hero-card {
-    background: linear-gradient(120deg, #172554, #2563EB);
-    padding: 38px;
-    border-radius: 20px;
-    margin-bottom: 25px;
-    color: white;
-}
-
-.hero-card h1 {
-    color: white;
-    font-size: 38px;
-    font-weight: 800;
-    margin-bottom: 10px;
-}
-
-.hero-card p {
-    color: #DBEAFE;
-    font-size: 16px;
-}
-
-.feature-card {
-    background: white;
-    border: 1px solid #E2E8F0;
-    border-radius: 15px;
-    padding: 20px;
-    min-height: 125px;
-    margin-bottom: 15px;
-}
-
-.feature-card h3 {
-    color: #1E3A8A;
-    font-size: 17px;
-}
-
-.feature-card p {
-    color: #64748B;
-    font-size: 14px;
-}
-
-.stTextInput input {
-    min-height: 48px;
-    border-radius: 12px;
-}
-
-.stButton button,
-.stFormSubmitButton button {
-    border-radius: 10px;
-    font-weight: 600;
-}
 # Sidebar dropdown to switch providers live
 provider = st.sidebar.selectbox(
     "Choose AI Provider",
