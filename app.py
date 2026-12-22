@@ -18,7 +18,7 @@ Style: Break down complex concepts into simple English with clear bullet points 
 Strict Refusal Rule: If asked about anything unrelated to studying or learning, reply:
 "Sorry, I'm AI StudyMate! I only help with studying, notes, and learning topics. What subject can I help you with today?"
 """
-MAX_DOC_CHARS = 3000000
+MAX_DOC_CHARS = 3500000
 
 st.set_page_config(page_title="AI StudyMate", page_icon="🎓")
 
